@@ -12,6 +12,7 @@
   <Project Path="GameCreator.Editor.Dialogue.csproj" />
   <Project Path="RealStep.Runtime.csproj" />
   <Project Path="SingularityGroup.HotReload.Runtime.Public.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Polyperfect.People.csproj" />
   <Project Path="RealStep.Demo.csproj" />
   <Project Path="SourceCode.Core.csproj" />
