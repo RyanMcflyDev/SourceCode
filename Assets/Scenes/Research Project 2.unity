@@ -5434,7 +5434,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6191324727559228411, guid: e87ba2b7bd35c1f4a8256de92f29eb89, type: 3}
       propertyPath: 'presetDurations.Array.data[2]'
-      value: 30
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 9033739095434148560, guid: e87ba2b7bd35c1f4a8256de92f29eb89, type: 3}
       propertyPath: topClipSpeed
